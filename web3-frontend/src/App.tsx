@@ -9,7 +9,6 @@ declare global {
 }
 
 export default function App() {
-  const [count, setCount] = useState(0);
   const CONTRACT_ADDRESS = "0xCE875E0736Af27eDFE66797e32bfD269539aDBe6";
   const contractABI = [
     "function sendTip(string memory _name, string memory _message) public payable",
