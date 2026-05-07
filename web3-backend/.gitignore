@@ -1,0 +1,24 @@
+# --- Security (CRITICAL) ---
+.env
+secret.json
+keys.json
+
+# --- Node Modules ---
+node_modules/
+
+# --- Hardhat Output Files ---
+# We ignore these because they are automatically generated every time you compile
+cache/
+artifacts/
+
+# --- Hardhat TypeChain ---
+typechain/
+typechain-types/
+
+# --- Hardhat Coverage ---
+coverage/
+coverage.json
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
